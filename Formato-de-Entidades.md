@@ -15,7 +15,6 @@
 
 <br>
 
-¡Por supuesto! A continuación, encontrarás las tablas en español para cada una de las entidades:
 
 ## Entidad: Mascota
 | Nombre del atributo | Definición | Dominio | Clave primaria | Único |
