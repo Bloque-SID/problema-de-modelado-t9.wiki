@@ -2,13 +2,13 @@
 
 | Nombre | Descripción | Tipo de entidad |
 | ------ | ----------- | --------------- |
-| Mascota | Animal de compañía doméstica | Débil |
 | Cliente | Persona que requiere el servicio de veterinaria para su mascota  | Fundamental |
 | Empleado | Trabajador de la veterinaria | Fundamental |
 | Cita | Momentos programados para la atención de una mascota | Fundamental |
+| Mascota | Animal de compañía doméstica | Débil |
 | Raza | Representa las razas de las mascotas  | Débil |
-| Especie | Categoría para clasificar las mascotas, tal que comparten características similares  | Secundaria |
 | Producto veterinario | Productos diseñados específicamente para su uso en animales  | Débil | 
+| Especie | Categoría para clasificar las mascotas, tal que comparten características similares  | Secundaria |
 | Tipo producto | Producto que se el cliente puede comprar para su mascota  | Secundaria |
 
 ---
