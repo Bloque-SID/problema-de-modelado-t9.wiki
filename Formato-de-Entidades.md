@@ -19,7 +19,7 @@
 ## Entidad: Mascota
 | Nombre del atributo | Definición | Dominio | Clave primaria | Único |
 | ------------------ | ---------- | ------- | -------------- | ----- |
-| idClient           | Identificador del dueño de la mascota | Entero | X |   |
+| idClient           | Identificador del dueño de la mascota | Entero | X | X  |
 | Nombre             | Nombre de la mascota | Cadena de caracteres |   |   |
 | Edad               | Edad de la mascota | Entero |   |   |
 | Raza               | Raza de la mascota | Cadena de caracteres |   |   |
@@ -50,7 +50,7 @@
 ## Entidad: Cita
 | Nombre del atributo | Definición | Dominio | Clave primaria | Único |
 | ------------------ | ---------- | ------- | -------------- | ----- |
-| IdCliente          | Identificador del cliente que hizo la cita | Entero | X |   |
+| IdCliente          | Identificador del cliente que hizo la cita | Entero | X | X  |
 | Fecha              | Fecha de la cita | Fecha | X |   |
 | Hora               | Hora de la cita | Hora |   |   |
 | IdMascota          | Identificador de la mascota con la cita | Entero | X |   |
@@ -73,7 +73,7 @@
 ## Entidad: Raza
 | Nombre del Atributo | Definición | Dominio | Clave Primaria | Único |
 | -------------- | ---------- | ------ | ----------- | ------ |
-| Nombre           | Nombre de la raza | Cadena de caracteres | X |   |
+| Nombre           | Nombre de la raza | Cadena de caracteres | X |  X |
 
 ## Entidad: Especie
 | Nombre del Atributo | Definición | Dominio | Clave Primaria | Único |
