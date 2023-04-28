@@ -15,7 +15,7 @@ La veterinaria PATAS Y GARRAS ha empezado a tener un mayor flujo de pacientes, p
 
 * [Transformación del modelo](./Transformacion)
 
-* [Prompts ChatGPT](./Prompts)
+* [Prompts ChatGPT](./Prompts-ChatGPT)
 
 
 
