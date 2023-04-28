@@ -1,6 +1,6 @@
 # Prompts de ChatGPT para el desarollo de la tarea
 
-===================================================================================
+=================================================================================
 ### Prompt 1
 
 Hola te voy a pasar una lista de entidades con sus relaciones. Espero que me devuelvas el código SQL funcional correspondiente.
@@ -40,7 +40,7 @@ Hola te voy a pasar una lista de entidades con sus relaciones. Espero que me dev
 * A race can be associated with a species, and a species can have only one race. Relationship of 1..1 between Race and Species.
 
 
-===================================================================================
+=================================================================================
 ### Respuesta
 
 -- create table Client
@@ -145,13 +145,13 @@ ALTER TABLE Breed ADD FOREIGN KEY (SpeciesName) REFERENCES Species(Name);
 
 <br>
 
-===================================================================================
+=================================================================================
 
 ### Prompt 2
 
 Ahora quiero que me reenvies el mismo código que me acabas de enviar pero con los alter table ya incluidos en las tablas y con todos los atributos empezando en letra minúscula.
 
-===================================================================================
+=================================================================================
 
 ### Respuesta
 
