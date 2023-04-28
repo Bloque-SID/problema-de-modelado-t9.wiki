@@ -8,7 +8,7 @@ La veterinaria PATAS Y GARRAS ha empezado a tener un mayor flujo de pacientes, p
 
 ![logo (2)](https://user-images.githubusercontent.com/94185596/235201807-411015b2-cc14-4b49-bc27-51d79a3ce9be.png)
 
-Ejemplo **ORIGINAL** implementado por los integrantes del grupo.
+Ejemplo **ORIGINAL** creado por los integrantes del grupo.
 
 # Links
 
