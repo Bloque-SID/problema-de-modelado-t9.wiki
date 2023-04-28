@@ -73,3 +73,9 @@ crear 50 inserts  en sql para la tabla Client, con sus atributos siendo , idClie
 
 =================================================================================
 
+=================================================================================
+
+Crear un modelo entidad relación donde se consideren las entidades, sus atributos, y distintas relaciones entre entidades tales como, cliente, mascota, raza, especie, cita, producto entre otras.
+
+=================================================================================
+
