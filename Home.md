@@ -9,13 +9,13 @@ La veterinaria PATAS Y GARRAS ha empezado a tener un mayor flujo de pacientes, p
 # Links
 
 
-* [Formato de entidades y atributos](./Format-entidades.md)
+* [Formato de entidades y atributos](./Format-entidades)
 
-* [Modelos conceptuales](./Modelos-conceptuales.md)
+* [Modelos conceptuales](./Modelos-conceptuales)
 
-* [Transformación del modelo](./Transformacion.md)
+* [Transformación del modelo](./Transformacion)
 
-* [Prompts ChatGPT](./Prompts.md)
+* [Prompts ChatGPT](./Prompts)
 
 
 
