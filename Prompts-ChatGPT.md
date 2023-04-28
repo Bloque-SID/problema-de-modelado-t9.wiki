@@ -67,3 +67,9 @@ Relaciones:
 
 =================================================================================
 
+=================================================================================
+
+crear 50 inserts  en sql para la tabla Client, con sus atributos siendo , idClient que es un entero empezando en 1 y terminando en 50,  name un nombre de una perosna real, lastName siendo un apellido de una personas real, siendo Address una direccion de la ciudad Cali-Colombia aleatoria menor a 100 letras,siendo email con un dominio @gmail.com o @outlook.com o @hotmail.com, telephone siendo 10 dígitos aleatorios empezando con 3, registrationDate con el formato 'YYYY-MM-DD'  y fechas distintas
+
+=================================================================================
+
