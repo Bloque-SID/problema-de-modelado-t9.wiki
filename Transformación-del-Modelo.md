@@ -27,9 +27,9 @@
 ![paso5](https://user-images.githubusercontent.com/94185596/235217424-552c5326-a044-40b9-9c5b-ba99f79086d7.png)
 
 
-## Paso
+## Paso 6
 ![paso6](https://user-images.githubusercontent.com/94185596/235217522-e1c143d4-e474-4f57-9ff9-47f08305e843.png)
- 6
+ 
 
 
 
