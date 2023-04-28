@@ -5,14 +5,12 @@
 ![ChenDiagram](https://user-images.githubusercontent.com/94185596/235198314-d3618b3e-8d72-4ac5-b700-82845be548bb.png)
 
 ---
-<br>
 
 # Diagrama usando Datamodeler
 
 ![DiagramaRelacion](https://user-images.githubusercontent.com/94185596/235198803-129c1707-8835-4355-98b9-e7e232fc9784.png)
 
 ---
-<br>
 
 # Diagrama lógico
 
