@@ -1,7 +1,57 @@
 # Prompts de ChatGPT para el desarollo de la tarea
 
 =================================================================================
-### Prompt 1
+
+### Prompt
+
+Eres un experto en los diagramas de Chenn. Contexto: La veterinaria PATAS Y GARRAS ha empezado a tener un mayor flujo de pacientes por lo optaron por modernizar sus métodos de registro y almacenamiento de datos, del tradicional y tedioso almacenamiento con folders a una base de datos digitalizada. Ahora, te daré las entidades con sus atributos de la veterinaria PATAS Y GARRAS en inglés. 
+
+* The entity “Pet” is a weak entity and has the following attributes: IdPet, Name, Age, Breed, Weight, registrarionDate.
+
+* The entity “Client” has the following attributes: IdClient, Name, LastName, Address, Email, telephone, registrationDate.
+
+* The entity “Employee” has the following attributes: IdEmployee, Name, LastName, HireDate, Salary, Rol.
+
+* The entity “Appointment” has the following attributes: IdClient,Date, Hour, IdPet.
+
+* The entity “VeterinaryProduct” has the following attributes: IdProduct, Name, Price, Dose.
+
+* The entity “ProductType” is a secondary entity and has the following attributes: Name, Type.
+
+* The entity “Breed” has the following attribute: Name. 
+
+* The entity “Species”  is a secondary entity and has the following attribute: Name.
+
+Con esa información, quiero que me digas todas las relaciones que existen para hacer un modelo conceptual usando la notación de Chen. 
+
+=================================================================================
+
+### Respuesta
+
+Based on the provided information, the following relationships can be identified for a conceptual model using Chen notation:
+
+1. One-to-Many relationship between Client and Pet (Client is the owner of one or more pets, while a pet can only have one owner)
+
+1. One-to-Many relationship between Employee and Appointment (An employee can have one or more appointments, while an appointment can only have one employee)
+
+1. Many-to-Many relationship between Pet and Breed (A pet can belong to one or more breeds, and a breed can have many pets)
+
+1. Many-to-Many relationship between VeterinaryProduct and ProductType (A product can belong to one or more types, and a type can have many products)
+
+1. One-to-Many relationship between Pet and Appointment (A pet can have one or more appointments, while an appointment can only have one pet)
+
+1. One-to-Many relationship between VeterinaryProduct and Appointment (A product can be used in one or more appointments, while an appointment can use only one product)
+
+1. One-to-Many relationship between Species and Breed (A species can have one or more breeds, while a breed can belong to only one species)
+
+Please note that the relationships mentioned above are based on the information provided, and there might be additional relationships that could be identified based on the specific requirements of the system.
+
+
+
+
+
+=================================================================================
+### Prompt 
 
 Hola te voy a pasar una lista de entidades con sus relaciones. Espero que me devuelvas el código SQL funcional correspondiente.
 
@@ -147,7 +197,7 @@ ALTER TABLE Breed ADD FOREIGN KEY (SpeciesName) REFERENCES Species(Name);
 
 =================================================================================
 
-### Prompt 2
+### Prompt
 
 Ahora quiero que me reenvies el mismo código que me acabas de enviar pero con los alter table ya incluidos en las tablas y con todos los atributos empezando en letra minúscula.
 
