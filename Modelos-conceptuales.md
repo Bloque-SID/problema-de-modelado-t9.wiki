@@ -6,13 +6,16 @@
 
 ---
 
-# Diagrama usando Datamodeler
+# Diagrama Relacional 
 
-![DiagramaRelacion](https://user-images.githubusercontent.com/94185596/235198803-129c1707-8835-4355-98b9-e7e232fc9784.png)
+![DiagramaRelacional](https://user-images.githubusercontent.com/94185596/235207591-af4da651-b8ea-4638-9a8e-efb425a58134.png)
+
 
 ---
 
 # Diagrama lógico
 
-![DiagramaLogico](https://user-images.githubusercontent.com/94185596/235198975-a95cc7e0-3b1b-450f-82d4-66933bf921e3.png)
+![DiagramaLogico](https://user-images.githubusercontent.com/94185596/235207652-606ef74d-0579-42d1-be3b-19c528e17340.png)
+
+
 
