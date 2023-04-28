@@ -1,4 +1,4 @@
-#Formato de entidades y atributos
+# Formato de entidades y atributos
 
 | Nombre | Descripción | Tipo de entidad |
 | ------ | ----------- | --------------- |
