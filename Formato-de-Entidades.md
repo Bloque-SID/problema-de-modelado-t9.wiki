@@ -17,9 +17,10 @@
 
 
 ## Entidad: Mascota
+**avillota: creo que hay un error con el identificador en esta entidad**
 | Nombre del atributo | Definición | Dominio | Clave primaria | Único |
 | ------------------ | ---------- | ------- | -------------- | ----- |
-| idClient           | Identificador del dueño de la mascota | Entero | X | X  |
+| **idClient  **         | Identificador del dueño de la mascota | Entero | X | X  |
 | Nombre             | Nombre de la mascota | Cadena de caracteres |   |   |
 | Edad               | Edad de la mascota | Entero |   |   |
 | Raza               | Raza de la mascota | Cadena de caracteres |   |   |
